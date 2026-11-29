@@ -29,7 +29,7 @@ Displaying data from external services in a pinned gist.
 * [book-box](https://github.com/amorriscode/book-box) ⭐ 27 | 🐛 5 | 🌐 JavaScript | 📅 2022-06-22 - Update a pinned gist to contain your latest reads from goodreads
 * [goodreads-box](https://github.com/mdluo/goodreads-box) ⭐ 27 | 🐛 3 | 🌐 TypeScript | 📅 2020-11-17 - Update a pinned gist to show your currently reading books and progress on Goodreads.
 * [movie-box](https://github.com/LuisAlejandro/movie-box) ⭐ 26 | 🐛 3 | 🌐 JavaScript | 📅 2024-09-30 - Update a pinned gist to contain your media center stats from Trakt.tv.
-* [playstation-box](https://github.com/Swilder-M/playstation-box) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2026-07-24 - Update a pinned gist to contain your PlayStation playtime leaderboard.
+* [playstation-box](https://github.com/Swilder-M/playstation-box) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-07-24 - Update a pinned gist to contain your PlayStation playtime leaderboard.
 * [rescue-box](https://github.com/joshghent/rescue-box) ⭐ 23 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-24 - Update a pinned gist to contain your daily productivity stats from RescueTime.
 * [solvedac-box](https://github.com/abiriadev/solvedac-box) ⭐ 22 | 🐛 3 | 🌐 Go | 📅 2026-07-10 - Update a pinned gist to show [solved.ac](https://solved.ac) profile.
 * [bilibili-box](https://github.com/KeJunMao/bilibili-box) ⭐ 18 | 🐛 0 | 🌐 TypeScript | 📅 2020-08-04 - Update a pinned gist to contain your latest Bilibili videos.
@@ -55,7 +55,7 @@ Displaying data from external services in a pinned gist.
 * [hackmd-box](https://github.com/tsen159/hackmd-box) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-08-02 - Update a pinned gist to show your latest HackMD notes.
 * [MapleStory-Pin-Box](https://github.com/YunJuho0010/MapleStory-Pin-Box) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-07-27 - Update a pinned gist to show your MapleStory (KMS) character's level, job, combat power, and server.
 * [monkeytype-box](https://github.com/artemnovichkov/monkeytype-box) ⭐ 1 | 🐛 0 | 🌐 Swift | 📅 2025-12-20 - Update a pinned gist with [Monkeytype](https://monkeytype.com) Personal Bests
-* [nba-box](https://github.com/23seriy/nba-box) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-22 - Update a pinned gist to contain your favourite NBA team stats, record, and recent game results.
+* [nba-box](https://github.com/23seriy/nba-box) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - Update a pinned gist to contain your favourite NBA team stats, record, and recent game results.
 * [steam-recent-games-box](https://github.com/YunJuho0010/Steam-Recent-Games-Box) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-07-27 - Update a pinned gist to contain your most recently played Steam game.
 * Code::Stats (<https://codestats.net/>)
   * [codestats-box-python](https://github.com/aksh1618/codestats-box-python) ⭐ 11 | 🐛 5 | 🌐 Python | 📅 2025-05-25 - A Python implementation of codestats-box. Update a pinned gist to contain your Code::Stats stats.
@@ -111,4 +111,4 @@ related or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

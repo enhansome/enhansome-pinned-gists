@@ -286,7 +286,7 @@
             "open_issues": 0,
             "owner": "sigming",
             "repo": "playstation-box",
-            "stars": 24,
+            "stars": 23,
             "topics": [
               "awesome-pinned-gists",
               "pinned-gist",
@@ -963,7 +963,7 @@
             "id": 1310551869,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T15:25:28Z",
+            "last_commit": "2026-11-28T15:29:00Z",
             "open_issues": 0,
             "owner": "23seriy",
             "repo": "nba-box",
@@ -1517,7 +1517,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:09:10.915Z",
+    "last_updated": "2026-11-29T07:44:28.311Z",
     "original_repository_info": {
       "archived": false,
       "description": "📌✨ A collection of awesome dynamic pinned gists for GitHub",
