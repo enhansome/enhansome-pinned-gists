@@ -963,8 +963,8 @@
             "id": 1310551869,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:29:00Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-30T08:34:07Z",
+            "open_issues": 1,
             "owner": "23seriy",
             "repo": "nba-box",
             "stars": 1,
@@ -1420,7 +1420,7 @@
                 "id": 842152835,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-24T20:39:44Z",
+                "last_commit": "2026-11-29T18:41:43Z",
                 "open_issues": 4,
                 "owner": "liby",
                 "repo": "recent-languages-box",
@@ -1517,7 +1517,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:44:28.311Z",
+    "last_updated": "2026-11-30T08:45:28.862Z",
     "original_repository_info": {
       "archived": false,
       "description": "📌✨ A collection of awesome dynamic pinned gists for GitHub",
@@ -1529,7 +1529,7 @@
       "open_issues": 1,
       "owner": "matchai",
       "repo": "awesome-pinned-gists",
-      "stars": 2124,
+      "stars": 2123,
       "topics": [
         "awesome",
         "awesome-list",
