@@ -19,7 +19,7 @@
             "open_issues": 8,
             "owner": "matchai",
             "repo": "bird-box",
-            "stars": 187,
+            "stars": 188,
             "topics": [
               "pinned-gist"
             ]
@@ -963,8 +963,8 @@
             "id": 1310551869,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:11:53Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T01:40:15Z",
+            "open_issues": 0,
             "owner": "23seriy",
             "repo": "nba-box",
             "stars": 1,
@@ -1517,7 +1517,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:18:48.359Z",
+    "last_updated": "2026-12-02T21:45:43.779Z",
     "original_repository_info": {
       "archived": false,
       "description": "📌✨ A collection of awesome dynamic pinned gists for GitHub",
@@ -1529,7 +1529,7 @@
       "open_issues": 1,
       "owner": "matchai",
       "repo": "awesome-pinned-gists",
-      "stars": 2123,
+      "stars": 2124,
       "topics": [
         "awesome",
         "awesome-list",
